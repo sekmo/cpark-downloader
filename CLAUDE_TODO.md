@@ -10,6 +10,6 @@
 - [x] Unit tests (vitest)
 - [x] Local smoke test against the real Canon API
 - [x] README
-- [ ] GitHub repo sekmo/cpark-downloader + push
-- [ ] Vercel project, APP_PASSWORD env var, git connect, production deploy
-- [ ] Verify live URL with password, download a file and compare bytes
+- [x] GitHub repo sekmo/cpark-downloader + push
+- [x] Vercel project, APP_PASSWORD env var, git connect, production deploy
+- [x] Verify live URL with password, download a file and compare bytes
