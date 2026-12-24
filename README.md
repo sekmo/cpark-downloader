@@ -14,7 +14,7 @@ Paste a Creative Park link (for example `https://creativepark.canon/en/contents/
 
 ```sh
 npm install
-echo 'APP_PASSWORD=CiaoCacone1!' > .env.local
+echo 'APP_PASSWORD=<your password>' > .env.local
 npm run dev
 ```
 
